@@ -14,17 +14,44 @@
          <img class="logo logo-30" src="find-my-stuff-logo.jpg" alt="Lost and Found" onclick="window.location.href='Campus-Lost-Found-home.html'">
          <h1 class="headline-main">Other Items</h1>
          
-         <button class="nav-button" onclick="window.location.href='bankCards.html'">Bank Cards</button>
-         <button class="nav-button" onclick="window.location.href='items.html'">Student Cards</button>
+         <button class="nav-button" onclick="window.location.href='Campus-Lost-Found-home.html'">Home</button>
          <button class="nav-button" onclick="window.location.href='list-item.html'">List Item</button>
      </div>
-    <div class="js-studentcard">
-      <img src="cd27-key.jpeg" alt="Bank Card">
-      <h1 class="biographicDetails js-itemName">CD 27 </h1>
-      <h2 class="biographicDetails js-pickUp">@Safe Keeping UJ APK</h2>
-    </div>
+    <div id="other-items-list" class="other-items-list" aria-live="polite"></div>
+
+    
   </body>
+    <script src="get-input.js"></script>
     <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        const listContainer = document.getElementById('other-items-list');
+        if (!listContainer) return;
+
+        // Render existing other items from JavaScript dataset
+        const items = (typeof loadDatabase === 'function' ? loadDatabase().otherItems : (window.lostItemsDatabase && window.lostItemsDatabase.otherItems)) || [];
+
+        if (items.length === 0) {
+          listContainer.innerHTML = '<p>No other items currently available.</p>';
+          return;
+        }
+
+        const ul = document.createElement('ul');
+        ul.style.listStyle = 'none';
+        ul.style.padding = '0';
+
+        items.forEach(item => {
+          const li = document.createElement('li');
+          li.style.border = '1px solid #ccc';
+          li.style.borderRadius = '8px';
+          li.style.padding = '12px';
+          li.style.marginBottom = '8px';
+          li.innerHTML = `<strong>${item.description}</strong><br><small>${item.location}</small>`;
+          ul.appendChild(li);
+        });
+
+        listContainer.innerHTML = '<h2>Current Other Items</h2>';
+        listContainer.appendChild(ul);
+      });
     </script>
  </html>
 
