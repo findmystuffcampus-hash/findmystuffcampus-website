@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+   <title>
+    Find My Stuff Campus
+   </title>
+   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+   <link rel="stylesheet" href="styles.css">
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+  </head>
+     <body style="margin: 0;" class="bodystyle">
+      <div class="heading home-heading">
+         <img src="find-my-stuff-logo.jpg" alt="UJ Logo" class="logo logo-20" onclick="window.location.href='Campus-Lost-Found-home.html'">
+         <h1 class="headline-main">Find your lost Student Card, Identity Card, Bank Card, Keys and more!</h1>
+         
+         <button class="nav-button" onclick="window.location.href='list-item.html'">List Item</button>
+     </div>
+      
+     <div class="school-logos">  
+      
+     </div>
+   
+     <h1 class="headline-uj">Now Serving students at the University of Johannesburg</h1>
+     
+<div id="search-result"></div>
+
+     <div class="search-container">
+        <div class="search-row">
+         <h1 class="input-headings">Search for your student card</h1>
+         <input class="js-student-number" type="text" id="searchstdNo." placeholder="Student number" onkeypress="if(event.key==='Enter') searchStudentCard()">
+         <img src="search.png" alt="Search Icon" class="search-icon" onclick="searchStudentCard()">
+        </div>
+
+        <div class="search-row">
+         <h1 class="input-headings">Search for your ID</h1>
+         <input class="js-id-number" type="text" id="searchidNo." placeholder="ID number" onkeypress="if(event.key==='Enter') searchidCard()">
+         <img src="search.png" alt="Search Icon" class="search-icon" onclick="searchidCard()">
+        </div>
+
+        <div class="search-row">
+         <h1 class="input-headings">Search for your Bank card</h1>
+         <input class="js-bank-number" type="text" id="searchCardNo." placeholder="Card number" onkeypress="if(event.key==='Enter') searchBankCard()">
+         <img src="search.png" alt="Search Icon" class="search-icon" onclick="searchBankCard()">
+        </div>
+
+        <div class="search-row">
+         <h1 class="input-headings">Bank Name</h1>
+         <input class="js-bank-name" type="text" id="searchBankName" placeholder="Bank name" onkeypress="if(event.key==='Enter') searchBankCard()">
+         <img src="search.png" alt="Search Icon" class="search-icon" onclick="searchBankCard()">
+        </div>
+
+        <div class="search-row">
+         <h1 class="input-headings">Any other items</h1>
+         <input class="js-item-description" type="text" id="searchInput" placeholder="Item description" onkeypress="if(event.key==='Enter') searchotherItems()">
+         <img src="search.png" alt="Search Icon" class="search-icon" onclick="searchotherItems()">
+        </div>
+
+     </div>
+   
+<script src="get-input.js"></script>      
+   
+   <div class="heading2">
+      <button class="downthereText" onclick="window.location.href='aboutus.html'">About Us</button>
+      <h1 class="downThere">Copyright © 2026 - Find My Stuff Campus.</h1>
+   </div>      
+      
+   
+ </html>
+

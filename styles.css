@@ -1,0 +1,400 @@
+/* ==============================================
+   Find My Stuff Campus - Global Styles
+   Global Styles & Common Components
+   ============================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  margin: 0;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ==============================================
+   Logo Styles
+   ============================================== */
+
+.logo {
+  border: 1px solid #FFB703;
+  cursor: pointer;
+  width: 80px;
+  height: auto;
+}
+
+/* ==============================================
+   Header/Navigation Styles
+   ============================================== */
+
+.heading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 15px;
+  gap: 15px;
+}
+
+/* Home page heading */
+.heading.home-heading {
+  background-color: #0a5e56;
+  border: 0px solid #F9d157;
+}
+
+/* Other pages heading */
+.heading.details-heading {
+  background-color: #9ef212;
+  border: 5px solid #9ef212;
+}
+
+.headline-uj {
+  font-size: clamp(13px, 3vw, 15px);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  text-align: center;
+  margin: 15px 0;
+}
+
+.home-heading .headline-uj {
+  color: #0a5e56;
+}
+
+.details-heading .headline-uj {
+  color: #fd7a56;
+}
+
+.headline-main {
+  font-size: clamp(16px, 4vw, 24px);
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-weight: bold;
+  text-align: center;
+  flex: 1;
+  min-width: 250px;
+  margin: 0;
+}
+
+.home-heading .headline-main {
+  color: white;
+}
+
+.details-heading .headline-main {
+  color: #0a5e56;
+}
+
+.input-headings {
+  font-size: clamp(13px, 3vw, 15px);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  text-align: center;
+  margin: 0;
+  white-space: nowrap;
+  color: #0a5e56;
+}
+
+.nav-button {
+  border: none;
+  border-radius: 25px;
+  padding: 8px 16px;
+  font-size: clamp(12px, 2.5vw, 16px);
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+  color: white;
+}
+
+.home-heading .nav-button {
+  background-color: #0a5e56;
+}
+
+.home-heading .nav-button:hover {
+  background-color: #083a35;
+  transition: background-color 0.3s ease;
+}
+
+.details-heading .nav-button {
+  background-color: #369383;
+}
+
+.details-heading .nav-button:hover {
+  background-color: #2a5d71;
+  transition: background-color 0.3s ease;
+}
+
+/* ==============================================
+   Search Container Styles
+   ============================================== */
+
+.search-container {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 10px;
+  align-items: center;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 0 15px;
+  flex: 1;
+}
+
+.search-row {
+  display: contents;
+}
+
+.search-row .input-headings {
+  text-align: left;
+  padding-left: 10px;
+  min-width: 150px;
+}
+
+input[type="text"] {
+  padding: 10px 15px;
+  font-size: clamp(12px, 2.5vw, 16px);
+  box-sizing: border-box;
+  border-radius: 25px;
+  border: 1px solid #0a5e56;
+  min-width: 150px;
+}
+
+.search-icon {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+/* ==============================================
+   School Logo Styles
+   ============================================== */
+
+.school-logos {
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+}
+
+.ujlogo {
+  width: 150px;
+  height: auto;
+  max-width: 90%;
+}
+
+/* ==============================================
+   Result Message Styles
+   ============================================== */
+
+.result-message {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.result-found {
+  background-color: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.result-not-found {
+  background-color: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+/* ==============================================
+   Footer Styles
+   ============================================== */
+
+.heading2 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-top: 1px solid #0a5e56;
+  background-color: #0a5e56;
+  gap: 10px;
+  margin-top: 25px;
+}
+
+.downThere {
+  font-size: clamp(12px, 2.5vw, 14px);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  text-align: center;
+  color: white;
+}
+
+.downthereText {
+  background-color: transparent;
+  color: white;
+  border: none;
+  font-size: clamp(12px, 2.5vw, 14px);
+  cursor: pointer;
+  text-align: center;
+  margin-top: 15px;
+  margin-bottom: 1px;
+}
+
+/* ==============================================
+   Card Display Styles
+   ============================================== */
+
+.textDetails {
+  font-size: clamp(13px, 3vw, 15px);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  text-align: center;
+  color: #27ba76;
+}
+
+.biographicDetails {
+  font-size: clamp(13px, 3vw, 15px);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  text-align: center;
+  color: black;
+  margin: 10px 0;
+}
+
+.js-studentcard {
+  display: block;
+  width: 300px;
+  height: auto;
+  align-items: center;
+  margin: 20px auto;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.js-studentcard img {
+  width: 200px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  border-radius: 8px;
+}
+
+button[onclick="change()"] {
+  display: block;
+  margin: 20px auto;
+  background-color: #369383;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 10px 20px;
+  font-size: clamp(12px, 2.5vw, 16px);
+  cursor: pointer;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+button[onclick="change()"]:hover {
+  background-color: #2a5d71;
+  transition: background-color 0.3s ease;
+}
+
+/* ==============================================
+   Logo Border Radius Variants
+   ============================================== */
+
+.logo.logo-20 {
+  border-radius: 20px;
+}
+
+.logo.logo-30 {
+  border-radius: 30px;
+}
+
+/* ==============================================
+   Mobile Styles (under 768px)
+   ============================================== */
+
+@media (max-width: 767px) {
+  .heading {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .headline-main {
+    font-size: 10px;
+    order: 2;
+  }
+
+  .logo {
+    order: 1;
+    width: 70px;
+  }
+
+  .nav-button {
+    font-size: 13px;
+    padding: 7px 12px;
+    order: 3;
+    width: 100%;
+  }
+
+  .search-container {
+    grid-template-columns: 1fr;
+    max-width: 100%;
+  }
+
+  .search-row {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 15px;
+  }
+
+  input[type="text"] {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .input-headings {
+    font-size: 13px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .search-icon {
+    align-self: center;
+  }
+
+  .js-studentcard {
+    width: 100%;
+    max-width: 300px;
+  }
+}
+
+/* ==============================================
+   Tablet Styles (768px to 1024px)
+   ============================================== */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  .search-container {
+    max-width: 90%;
+  }
+
+  input[type="text"] {
+    max-width: 250px;
+  }
+
+  .js-studentcard {
+    width: 280px;
+  }
+}
+
+/* ==============================================
+   Desktop Styles (1025px and above)
+   ============================================== */
+
+@media (min-width: 1025px) {
+  .heading {
+    justify-content: space-between;
+  }
+}
